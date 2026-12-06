@@ -4,6 +4,7 @@ format = """
 [](red)\
 $os\
 $username\
+$hostname\
 [](bg:peach fg:red)\
 $directory\
 [](bg:yellow fg:peach)\
@@ -377,3 +378,7 @@ surface0 = "#e0e4e8"
 base = "#fcfcfc"
 mantle = "#fafafa"
 crust = "#f8f9fa"
+
+[hostname]
+ssh_only = false
+format = '@[$hostname]($style):'
